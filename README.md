@@ -182,7 +182,6 @@ CUDA_VISIBLE_DEVICES=1 python \
 ### 2. 启动 FastAPI 后端
 
 ```bash
-cd /root/group-shared/digital-human/sunxiaohui/my_Agent
 PYTHONPATH=. sxh_envs/bin/python \
   -m uvicorn Diet_Manage.web.backend.app:app \
   --host 0.0.0.0 \
