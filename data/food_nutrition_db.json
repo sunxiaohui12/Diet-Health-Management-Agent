@@ -1,0 +1,182 @@
+[
+  {
+    "name": "馒头",
+    "aliases": ["馒头", "白馒头", "mantou", "steamed bun"],
+    "kcal_per_100g": 223,
+    "protein_per_100g": 7.0,
+    "carbs_per_100g": 46.7,
+    "fat_per_100g": 1.1,
+    "portion_to_grams": {"small": 50, "medium": 80, "large": 120}
+  },
+  {
+    "name": "米饭",
+    "aliases": ["白米饭", "米饭", "rice"],
+    "kcal_per_100g": 116,
+    "protein_per_100g": 2.6,
+    "carbs_per_100g": 25.9,
+    "fat_per_100g": 0.3,
+    "portion_to_grams": {"small": 100, "medium": 150, "large": 220}
+  },
+  {
+    "name": "鸡胸肉",
+    "aliases": ["鸡胸", "鸡胸肉", "chicken breast"],
+    "kcal_per_100g": 165,
+    "protein_per_100g": 31.0,
+    "carbs_per_100g": 0.0,
+    "fat_per_100g": 3.6,
+    "portion_to_grams": {"small": 80, "medium": 130, "large": 180}
+  },
+  {
+    "name": "鸡蛋",
+    "aliases": ["蛋", "鸡蛋", "egg"],
+    "kcal_per_100g": 144,
+    "protein_per_100g": 12.7,
+    "carbs_per_100g": 1.1,
+    "fat_per_100g": 9.9,
+    "portion_to_grams": {"small": 40, "medium": 50, "large": 65}
+  },
+  {
+    "name": "牛奶",
+    "aliases": ["纯牛奶", "牛奶", "milk"],
+    "kcal_per_100g": 54,
+    "protein_per_100g": 3.4,
+    "carbs_per_100g": 5.0,
+    "fat_per_100g": 3.2,
+    "portion_to_grams": {"small": 180, "medium": 250, "large": 350}
+  },
+  {
+    "name": "无糖酸奶",
+    "aliases": ["酸奶", "无糖酸奶", "yogurt"],
+    "kcal_per_100g": 68,
+    "protein_per_100g": 3.5,
+    "carbs_per_100g": 6.5,
+    "fat_per_100g": 3.0,
+    "portion_to_grams": {"small": 120, "medium": 180, "large": 250}
+  },
+  {
+    "name": "苹果",
+    "aliases": ["苹果", "apple"],
+    "kcal_per_100g": 53,
+    "protein_per_100g": 0.3,
+    "carbs_per_100g": 13.7,
+    "fat_per_100g": 0.2,
+    "portion_to_grams": {"small": 120, "medium": 180, "large": 250}
+  },
+  {
+    "name": "香蕉",
+    "aliases": ["香蕉", "banana"],
+    "kcal_per_100g": 93,
+    "protein_per_100g": 1.4,
+    "carbs_per_100g": 22.8,
+    "fat_per_100g": 0.2,
+    "portion_to_grams": {"small": 80, "medium": 120, "large": 180}
+  },
+  {
+    "name": "豆腐",
+    "aliases": ["豆腐", "tofu"],
+    "kcal_per_100g": 82,
+    "protein_per_100g": 8.1,
+    "carbs_per_100g": 1.9,
+    "fat_per_100g": 4.8,
+    "portion_to_grams": {"small": 80, "medium": 140, "large": 220}
+  },
+  {
+    "name": "西兰花",
+    "aliases": ["西兰花", "broccoli"],
+    "kcal_per_100g": 34,
+    "protein_per_100g": 2.8,
+    "carbs_per_100g": 6.6,
+    "fat_per_100g": 0.4,
+    "portion_to_grams": {"small": 80, "medium": 130, "large": 200}
+  },
+  {
+    "name": "红薯",
+    "aliases": ["红薯", "地瓜", "sweet potato"],
+    "kcal_per_100g": 99,
+    "protein_per_100g": 1.6,
+    "carbs_per_100g": 23.1,
+    "fat_per_100g": 0.2,
+    "portion_to_grams": {"small": 100, "medium": 160, "large": 240}
+  },
+  {
+    "name": "玉米",
+    "aliases": ["玉米", "corn"],
+    "kcal_per_100g": 106,
+    "protein_per_100g": 3.4,
+    "carbs_per_100g": 22.8,
+    "fat_per_100g": 1.2,
+    "portion_to_grams": {"small": 80, "medium": 130, "large": 200}
+  },
+  {
+    "name": "牛肉",
+    "aliases": ["牛肉", "beef"],
+    "kcal_per_100g": 203,
+    "protein_per_100g": 20.2,
+    "carbs_per_100g": 0.0,
+    "fat_per_100g": 13.0,
+    "portion_to_grams": {"small": 80, "medium": 130, "large": 200}
+  },
+  {
+    "name": "三文鱼",
+    "aliases": ["三文鱼", "salmon"],
+    "kcal_per_100g": 206,
+    "protein_per_100g": 22.1,
+    "carbs_per_100g": 0.0,
+    "fat_per_100g": 12.3,
+    "portion_to_grams": {"small": 70, "medium": 120, "large": 180}
+  },
+  {
+    "name": "虾仁",
+    "aliases": ["虾仁", "虾", "shrimp"],
+    "kcal_per_100g": 93,
+    "protein_per_100g": 18.6,
+    "carbs_per_100g": 0.7,
+    "fat_per_100g": 0.8,
+    "portion_to_grams": {"small": 70, "medium": 120, "large": 180}
+  },
+  {
+    "name": "燕麦",
+    "aliases": ["燕麦", "oats"],
+    "kcal_per_100g": 367,
+    "protein_per_100g": 15.0,
+    "carbs_per_100g": 61.0,
+    "fat_per_100g": 6.0,
+    "portion_to_grams": {"small": 25, "medium": 40, "large": 60}
+  },
+  {
+    "name": "全麦面包",
+    "aliases": ["全麦面包", "全麦吐司", "whole wheat bread"],
+    "kcal_per_100g": 247,
+    "protein_per_100g": 12.0,
+    "carbs_per_100g": 41.0,
+    "fat_per_100g": 4.2,
+    "portion_to_grams": {"small": 35, "medium": 50, "large": 80}
+  },
+  {
+    "name": "生菜沙拉",
+    "aliases": ["沙拉", "生菜沙拉", "salad"],
+    "kcal_per_100g": 33,
+    "protein_per_100g": 1.4,
+    "carbs_per_100g": 4.5,
+    "fat_per_100g": 1.2,
+    "portion_to_grams": {"small": 90, "medium": 150, "large": 220}
+  },
+  {
+    "name": "清炒时蔬",
+    "aliases": ["时蔬", "清炒时蔬", "vegetable stir fry"],
+    "kcal_per_100g": 62,
+    "protein_per_100g": 2.0,
+    "carbs_per_100g": 7.5,
+    "fat_per_100g": 2.8,
+    "portion_to_grams": {"small": 90, "medium": 150, "large": 230}
+  },
+  {
+    "name": "拌饭",
+    "aliases": ["拌饭", "韩式拌饭", "石锅拌饭", "bibimbap", "mixed rice bowl"],
+    "kcal_per_100g": 150,
+    "protein_per_100g": 5.5,
+    "carbs_per_100g": 24.0,
+    "fat_per_100g": 3.5,
+    "portion_to_grams": {"small": 300, "medium": 450, "large": 600}
+  }
+]
