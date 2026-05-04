@@ -166,10 +166,9 @@ flowchart LR
 示例命令：
 
 ```bash
-cd /root/group-shared/digital-human/sunxiaohui/my_Agent
-CUDA_VISIBLE_DEVICES=1 /root/group-shared/digital-human/conda/envs/sxh_envs/bin/python \
+CUDA_VISIBLE_DEVICES=1 python \
   -m vllm.entrypoints.openai.api_server \
-  --model /root/group-shared/digital-human/sunxiaohui/my_Agent/qwen2.5vl-posttraining/Qwen/Qwen2.5-VL-7B-Instruct \
+  --model Qwen/Qwen2.5-VL-7B-Instruct \
   --served-model-name Qwen/Qwen2.5-VL-7B-Instruct-AWQ \
   --host 127.0.0.1 \
   --port 8000 \
@@ -184,7 +183,7 @@ CUDA_VISIBLE_DEVICES=1 /root/group-shared/digital-human/conda/envs/sxh_envs/bin/
 
 ```bash
 cd /root/group-shared/digital-human/sunxiaohui/my_Agent
-PYTHONPATH=. /root/group-shared/digital-human/conda/envs/sxh_envs/bin/python \
+PYTHONPATH=. sxh_envs/bin/python \
   -m uvicorn Diet_Manage.web.backend.app:app \
   --host 0.0.0.0 \
   --port 8010
@@ -199,7 +198,7 @@ curl http://127.0.0.1:8010/api/health
 ### 3. 启动 React 前端
 
 ```bash
-cd /root/group-shared/digital-human/sunxiaohui/my_Agent/Diet_Manage/web/frontend
+cd Diet_Manage/web/frontend
 npm install --registry=https://registry.npmmirror.com
 npm run dev
 ```
@@ -217,15 +216,13 @@ http://localhost:5173/
 健康评估与饮食建议：
 
 ```bash
-cd /root/group-shared/digital-human/sunxiaohui/my_Agent
-PYTHONPATH=. /root/group-shared/digital-human/conda/envs/sxh_envs/bin/python -m Diet_Manage.cli_app
+PYTHONPATH=. sxh_envs/bin/python -m Diet_Manage.cli_app
 ```
 
 图片饮食记录：
 
 ```bash
-cd /root/group-shared/digital-human/sunxiaohui/my_Agent
-PYTHONPATH=. /root/group-shared/digital-human/conda/envs/sxh_envs/bin/python \
+PYTHONPATH=. /sxh_envs/bin/python \
   -m Diet_Manage.cli_app \
   --image /path/to/food.jpg \
   --user-id 001 \
